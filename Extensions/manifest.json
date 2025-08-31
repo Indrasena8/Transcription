@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Real-Time Transcriber",
+  "version": "1.0",
+  "description": "Captures audio from the active tab for real-time transcription.",
+  "permissions": [
+    "activeTab",
+    "tabCapture",
+    "storage",
+    "sidePanel",
+    "offscreen" 
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {
+    "default_title": "Open Transcriber"
+  }
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Real-Time Transcriber</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 15px;
+      margin: 0;
+      background-color: #f4f4f9;
+      color: #333;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .controls {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 15px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      transition: background-color 0.3s;
+    }
+    #startBtn {
+      background-color: #4CAF50;
+    }
+    #startBtn:hover {
+      background-color: #45a049;
+    }
+    #stopBtn {
+      background-color: #f44336;
+      margin-left: 10px;
+      display: none;
+    }
+    #stopBtn:hover {
+      background-color: #da190b;
+    }
+    #transcript {
+      flex-grow: 1;
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      padding: 10px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="controls">
+    <button id="startBtn">Start Recording</button>
+    <button id="stopBtn">Stop Recording</button>
+  </div>
+  <div id="transcript"></div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
